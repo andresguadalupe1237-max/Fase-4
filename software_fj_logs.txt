@@ -1,0 +1,37 @@
+2026-05-12 20:49:17,225 - INFO - Cliente registrado: Juan Perez
+2026-05-12 20:49:17,226 - ERROR - Error registrando cliente: El nombre no puede estar vacio
+2026-05-12 20:49:17,226 - ERROR - Error registrando cliente: Documento invalido
+2026-05-12 20:49:17,226 - ERROR - Error registrando cliente: Correo invalido
+2026-05-12 20:49:17,226 - INFO - Servicio registrado: Sala Premium
+2026-05-12 20:49:17,226 - INFO - Servicio registrado: Computadores
+2026-05-12 20:49:17,226 - INFO - Servicio registrado: Consultoria
+2026-05-12 20:49:17,227 - ERROR - La tarifa debe ser mayor que cero
+2026-05-12 20:49:17,227 - INFO - Reserva confirmada para Juan Perez
+2026-05-12 20:49:17,227 - INFO - Pago procesado correctamente: $160650.0
+2026-05-12 20:49:17,227 - INFO - Finalizo el proceso de pago
+2026-05-12 20:49:17,228 - ERROR - Error en reserva: La duracion debe ser mayor que cero
+2026-05-12 20:49:17,228 - INFO - Reserva confirmada para Juan Perez
+2026-05-12 20:49:17,228 - INFO - Pago procesado correctamente: $439110.0
+2026-05-12 20:49:17,228 - INFO - Finalizo el proceso de pago
+2026-05-12 20:50:19,439 - INFO - Cliente registrado: Juan Perez
+2026-05-12 20:50:19,440 - ERROR - Error registrando cliente: El nombre no puede estar vacio
+2026-05-12 20:50:19,440 - ERROR - Error registrando cliente: Documento invalido
+2026-05-12 20:50:19,440 - ERROR - Error registrando cliente: Correo invalido
+2026-05-12 20:50:19,440 - INFO - Servicio registrado: Sala Premium
+2026-05-12 20:50:19,441 - INFO - Servicio registrado: Computadores
+2026-05-12 20:50:19,441 - INFO - Servicio registrado: Consultoria
+2026-05-12 20:50:19,441 - ERROR - La tarifa debe ser mayor que cero
+2026-05-12 20:50:19,441 - INFO - Reserva confirmada para Juan Perez
+2026-05-12 20:50:19,441 - INFO - Pago procesado correctamente: $160650.0
+2026-05-12 20:50:19,441 - INFO - Finalizo el proceso de pago
+2026-05-12 20:50:19,442 - ERROR - Error en reserva: La duracien debe ser mayor que cero
+2026-05-12 20:50:19,442 - INFO - Reserva confirmada para Juan Perez
+2026-05-12 20:50:19,442 - INFO - Pago procesado correctamente: $439110.0
+2026-05-12 20:50:19,442 - INFO - Finalizo el proceso de pago
+2026-05-12 21:04:01,896 - INFO - Cliente registrado: Andres
+2026-05-12 21:11:11,181 - INFO - Cliente registrado: Cristina
+2026-05-12 21:11:49,624 - INFO - Cliente registrado: Adrian 
+2026-05-12 21:12:41,446 - INFO - Cliente registrado: yeferson 
+2026-05-12 21:13:26,757 - INFO - Cliente registrado: Isabella 
+2026-05-12 21:14:14,140 - INFO - Servicio registrado: Alquiler de equipos 
+2026-05-12 21:27:55,858 - INFO - Cliente registrado: andrea 
